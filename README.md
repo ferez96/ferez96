@@ -1,40 +1,44 @@
-![Profile Views](https://komarev.com/ghpvc/?username=ferez96&color=grey&style=flat)
+# Dương Thái Minh (Ferez)
 
-# Duong Thai Minh (Ferez)
-![Go](https://img.shields.io/badge/Go-00ADD8?style=flat&logo=go&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
+Senior Software Engineer in Ho Chi Minh City. 7+ years of backend work: Go, distributed systems, competitive programming.
 
-Senior Software Engineer — 7+ years backend. Go, distributed systems, competitive programming.  
-Open to new roles.
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-ferez96-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://linkedin.com/in/ferez96)
-
----
+[Portfolio](https://ferez96.com/portfolio/) · [LinkedIn](https://www.linkedin.com/in/ferez96)
 
 ## Experience
 
-**Axon** — Software Engineer II (Go) · Mar 2022 – Dec 2025  
-6+ microservices across 10 production environments. Platform serving 18,000+ law enforcement agencies.
+**Axon** · Software Engineer II (Go) · Mar 2022 – Dec 2025
 
-- Led monolith extraction: traced fragmented write ownership across 5 services, centralized domain logic, eliminated cross-team release dependencies. Change cycles: days → hours.
-- Co-led architecture and delivery of Face Re-Identification (identity clustering across 12h video evidence). Defended design before department leadership. Part of Axon's Top 5 Giant Leaps 2024.
+6+ microservices across 10 production environments, on a platform serving 18,000+ law enforcement agencies.
 
-**Teko** — Backend Engineer (Go / Python) · Sep 2019 – Jan 2022  
-Invoice calculation (millions of orders), financial transaction processing, finance document management.
+- **Marker Management Service, owner.** Led its extraction from the monolith. Traced fragmented write ownership across 5 services, centralized the domain logic and removed cross-team release dependencies. Change cycles went from days to hours.
+- **Face Re-Identification, design co-lead.** Identity clustering across 12 hours of video evidence. Defended the design before department leadership. Part of Axon's Top 5 Giant Leaps 2024.
 
-**VNG (Zalo)** — Associate Software Developer (Java / C++) · Jan 2018 – May 2019  
+**Teko** · Backend Engineer (Go, Python) · Sep 2019 – Jan 2022
+
+Invoice calculation for millions of orders, financial transaction processing and finance document management.
+
+**VNG (Zalo)** · Intern to Associate Software Developer (Java, C++) · Jan 2018 – May 2019
+
 Internal JVM profiling library for APM and dashboard visualization.
-
----
 
 ## Projects
 
-### [Road2BlackRed](https://github.com/ferez96/road2blackred)
+- **[Progames](https://github.com/ferez96/progames)** (Go): players submit bots that compete at Caro (Gomoku). The system compiles them, runs them in isolated containers and replays each match.
+- **[career-path](https://github.com/ferez96/career-path-2026)** (Claude plugin): five skills for running a software engineering job search from your own notes.
+- **[Road2BlackRed](https://github.com/ferez96/road2blackred)** (C++, Go, Python): my competitive programming archive since 2017.
 
-### [Progames](https://github.com/ferez96/progames)
+## Skills
 
----
+| | |
+|---|---|
+| **Languages** | Go, Python, Java, C++ |
+| **Architecture** | Distributed systems, microservices, event-driven architecture, API design, domain modeling |
+| **Data and messaging** | Azure SQL, MySQL, Cassandra, Redis, Kafka, RabbitMQ, ActiveMQ |
+| **Infrastructure** | Kubernetes, Docker, Terraform, ArgoCD |
+| **Observability** | Prometheus, Grafana, OpenTelemetry, Splunk, Sentry |
 
-## Activity
+## Competitive programming
 
-![Contribution Graph](https://github-readme-activity-graph.vercel.app/graph?username=ferez96&theme=github-compact&hide_border=true)
+- Vietnam Informatics Olympiad 2017, First Prize
+- ACM-ICPC 2016, Vietnam National rank 19, Asia Nha Trang Regional rank 38
+- Founder, Bach Khoa Algorithms Club (2019 – 2020)
