@@ -1,8 +1,15 @@
+![Profile Views](https://komarev.com/ghpvc/?username=ferez96&color=grey&style=flat)
+
 # Dương Thái Minh (Ferez)
 
-Senior Software Engineer in Ho Chi Minh City. 7+ years of backend work: Go, distributed systems, competitive programming.
+![Go](https://img.shields.io/badge/Go-00ADD8?style=flat&logo=go&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-ferez96-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://linkedin.com/in/ferez96)
 
-[Portfolio](https://ferez96.com/portfolio/) · [LinkedIn](https://www.linkedin.com/in/ferez96)
+Senior Software Engineer in Ho Chi Minh City. 7+ years of backend work: Go, distributed systems, competitive programming.
+Open to new roles.
+
+[ferez96.com](https://ferez96.com)
 
 ## Experience
 
@@ -42,3 +49,7 @@ Internal JVM profiling library for APM and dashboard visualization.
 - Vietnam Informatics Olympiad 2017, First Prize
 - ACM-ICPC 2016, Vietnam National rank 19, Asia Nha Trang Regional rank 38
 - Founder, Bach Khoa Algorithms Club (2019 – 2020)
+
+## Activity
+
+![Contribution Graph](https://github-readme-activity-graph.vercel.app/graph?username=ferez96&theme=github-compact&hide_border=true)
