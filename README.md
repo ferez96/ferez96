@@ -17,7 +17,7 @@ Open to new roles.
 
 6+ microservices across 10 production environments, on a platform serving 18,000+ law enforcement agencies.
 
-- **Marker Management Service, owner.** Led its extraction from the monolith. Traced fragmented write ownership across 5 services, centralized the domain logic and removed cross-team release dependencies. Change cycles went from days to hours.
+- **Marker Management Service, owner.** Led its extraction from the monolith. Traced fragmented write ownership across 5 services, centralized the domain logic and removed cross-team release dependencies. Change cycles went from 2 weeks to hours.
 - **Face Re-Identification, design co-lead.** Identity clustering across 12 hours of video evidence. Defended the design before department leadership. Part of Axon's Top 5 Giant Leaps 2024.
 
 **Teko** · Backend Engineer (Go, Python) · Sep 2019 – Jan 2022
@@ -40,6 +40,7 @@ Internal JVM profiling library for APM and dashboard visualization.
 |---|---|
 | **Languages** | Go, Python, Java, C++ |
 | **Architecture** | Distributed systems, microservices, event-driven architecture, API design, domain modeling |
+| **AI** | AI automation, agent systems |
 | **Data and messaging** | Azure SQL, MySQL, Cassandra, Redis, Kafka, RabbitMQ, ActiveMQ |
 | **Infrastructure** | Kubernetes, Docker, Terraform, ArgoCD |
 | **Observability** | Prometheus, Grafana, OpenTelemetry, Splunk, Sentry |
