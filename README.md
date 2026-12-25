@@ -38,11 +38,8 @@ Invoice calculation for millions of orders, financial transaction processing and
 
 Internal JVM profiling library for APM and dashboard visualization.
 
-## AI products I built for myself
+## AI product I built for myself
 
-- **Agent harness** (Claude Code, Python, Go, private): review agents, guardrails enforced by code, health checks that catch silent failures and a Telegram bridge.
-- **jarvis-agent** (Python, Chroma, MCP, private): retrieval over my own notes in Vietnamese and English. Indexing runs locally and access is read-only.
-- **repo-inspector** (Python, private): a code knowledge base where every claim cites its evidence in the source.
 - **[career-path](https://github.com/ferez96/career-path-2026)** (Claude plugin): five skills for running a software engineering job search from your own notes.
 
 ## Other projects
