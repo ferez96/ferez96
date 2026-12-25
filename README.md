@@ -53,7 +53,7 @@ Internal JVM profiling library for APM and dashboard visualization.
 |---|---|
 | **Languages** | Go, Python, Java, C++ |
 | **Architecture** | Distributed systems, microservices, event-driven architecture, API design, domain modeling |
-| **AI** | AI automation, agent systems, Claude Code (subagents, skills, hooks), MCP servers, semantic search |
+| **AI** | ML-backed features in production, cost / load / latency trade-offs, Claude Code (subagents, skills, hooks), MCP servers |
 | **Data and messaging** | PostgreSQL, Azure SQL, MySQL, Cassandra, Redis, Kafka, RabbitMQ, ActiveMQ |
 | **Infrastructure** | Kubernetes, Docker, Terraform, ArgoCD |
 | **Observability** | Prometheus, Grafana, OpenTelemetry, Splunk, Sentry |
